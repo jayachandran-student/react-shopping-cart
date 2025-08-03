@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React Shopping Cart
 
 A responsive shopping cart web application built using **React.js**, inspired by the [StartBootstrap Shop Homepage](https://startbootstrap.com/previews/shop-homepage). This project demonstrates how to manage product listings, user interactions, and dynamic cart functionality using React components and state.
@@ -30,3 +31,6 @@ A responsive shopping cart web application built using **React.js**, inspired by
 ---
 
 ## 📁 Folder Structure
+=======
+# react-shopping-cart
+>>>>>>> 0f38d9a6b2ee1e0f2e57184dcd40c50677f04f29
